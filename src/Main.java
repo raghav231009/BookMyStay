@@ -1,16 +1,6 @@
 public class Main {
     public static void main(String[] args) {
 
-        /**
-         * Book My Stay App
-         * Version: 1.0
-         * Description: Entry point of the Hotel Booking Management System.
-         * This program demonstrates how a Java application starts execution
-         * and displays a welcome message to the user.
-         *
-         * @author BookMyStay Team
-         * @version 1.0
-         */
 
         String appName = "Book My Stay - Hotel Booking Management System";
         String version = "Version 1.0";
